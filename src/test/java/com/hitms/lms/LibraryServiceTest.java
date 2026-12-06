@@ -1,8 +1,8 @@
 package com.hitms.lms;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.*;
 
 class LibraryServiceTest {
 
@@ -16,7 +16,7 @@ class LibraryServiceTest {
     void issueBookDecreasesCopies() throws BookUnavailableException {
         LibraryService service = new LibraryService();
         service.addBook("Clean Code", 2);
-        assertEquals(2, service.issueBook("Clean Code"));
+        assertEquals(1, service.issueBook("Clean Code"));
     }
 
     @Test
