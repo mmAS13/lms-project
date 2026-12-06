@@ -11,7 +11,7 @@ public class FineCalculator {
     private static final double MAX_FINE = 20.0;
 
     /**
-     * Calculates the fine for an overdue item.
+     * Calculates the fine for an overdue item: no charge for the first 5 days, then 0.5 per day, capped at 20.0.
      *
      * @param daysOverdue how many days past the due date
      * @return the fine, between 0 and the maximum fine

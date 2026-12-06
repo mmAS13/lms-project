@@ -25,7 +25,7 @@ public class LibraryService {
     }
 
     /**
-     * Issues one copy of the given title from the catalogue.
+     * Issues one copy of the given title and returns the copies remaining.
      *
      * @param title the title of the book to issue
      * @return the number of copies remaining after the issue
